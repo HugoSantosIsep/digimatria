@@ -5,7 +5,6 @@ import xarray as xr
 df_image = pd.read_csv("dataset_image.csv")
 
 df_image =df_image.drop("ImagePath", axis=1)
-df_image =df_image.drop("AnomalyID", axis=1)
 df_image =df_image.drop("FacadeRoofID", axis=1)
 df_image =df_image.drop("Coordinates", axis=1)
 df_image =df_image.drop("Coordinates (x,y)", axis=1)
@@ -15,6 +14,7 @@ ds = xr.open_dataset("Valadares_Jan_Jun_2025_Master.nc")
 
 df = ds.to_dataframe().reset_index()
 
+df.to_csv("copernicus.csv", index=False)
 
 
 
