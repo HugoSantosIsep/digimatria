@@ -10,7 +10,7 @@ df_image =df_image.drop("Coordinates", axis=1)
 df_image =df_image.drop("Coordinates (x,y)", axis=1)
 
 # Copernicos data
-ds = xr.open_dataset("Valadares_Jan_Jun_2025_Master.nc")
+ds = xr.open_dataset("Valadares_Jan_Jun_2025_Master.nc", engine="netcdf4")
 
 df = ds.to_dataframe().reset_index()
 
