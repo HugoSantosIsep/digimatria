@@ -1,4 +1,4 @@
-AnomalyID,FacadeRoofID,AnomalyType,Coordinates,"Coordinates (x,y)",Area (cm2),ImagePath
+﻿AnomalyID,FacadeRoofID,AnomalyType,Coordinates,"Coordinates (x,y)",Area (cm2),ImagePath
 Figura_1#0,FN,corrosion,"[-15.874,37.731,135.654]","[700,2888]//[700,2915]//[725,2915]//[727,2913]//[727,2911]//[728,2910]//[728,2891]//[727,2890]//[727,2888]",19.97435,C:\Users\bolseiro\Documents\DIGIMATRIA\Obras\Santo Tirso\Processing\Imagens_seg\Figura_1.png
 Figura_1#1,FN,corrosion,"[-18.025,37.136,135.662]","[3218,2930]//[3218,2958]//[3219,2959]//[3220,2959]//[3221,2960]//[3244,2960]//[3245,2959]//[3246,2959]//[3248,2957]//[3248,2956]//[3250,2954]//[3250,2936]//[3249,2935]//[3249,2933]//[3248,2932]//[3248,2930]",23.866956,C:\Users\bolseiro\Documents\DIGIMATRIA\Obras\Santo Tirso\Processing\Imagens_seg\Figura_1.png
 Figura_100#1,FN,corrosion,"[-10.263,39.326,124.611]","[3243,1263]//[3243,1293]//[3276,1300]//[3315,1318]//[3411,1317]//[3419,1315]//[3446,1301]//[3505,1297]//[3521,1289]//[3520,1262]",197.411373,C:\Users\bolseiro\Documents\DIGIMATRIA\Obras\Santo Tirso\Processing\Imagens_seg\Figura_100.png
