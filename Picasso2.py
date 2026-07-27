@@ -146,7 +146,7 @@ if __name__ == "__main__":
     # 5. Configurações de caminhos
     pasta_imagens_originais = "previews_degradacao_temporal/metricas_anomalias_faces_malha_degradacao_t20_10a_00m/overlay"
     pasta_resultados = "result_image"
-    caminho_json_coordenadas = "dataset/anotacoes_areas.json"
+    caminho_json_coordenadas = "contornos_segmentados.json"
 
     print("Gerando imagens anotadas...")
 
